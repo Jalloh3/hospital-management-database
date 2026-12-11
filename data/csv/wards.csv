@@ -1,0 +1,8 @@
+ward_id,department_id,name,bed_count
+1,1,Male Medical Ward,20
+2,1,Female Medical Ward,20
+3,2,Paediatric Ward,24
+4,2,Nutrition Ward,10
+5,3,Maternity Ward,20
+6,4,Surgical Ward,14
+7,5,Emergency Observation,6

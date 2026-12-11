@@ -1,0 +1,7 @@
+department_id,name,department_type
+1,Internal Medicine,Inpatient
+2,Paediatrics,Inpatient
+3,Obstetrics & Gynaecology,Inpatient
+4,Surgery,Inpatient
+5,Emergency,Emergency
+6,Outpatient Department,Outpatient

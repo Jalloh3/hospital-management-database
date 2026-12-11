@@ -1,0 +1,42 @@
+staff_id,first_name,last_name,role,department_id,hire_date
+1,Mohamed,Mansaray,Specialist,1,2013-06-29
+2,Isatu,Sillah,Medical Officer,1,2009-12-13
+3,Ibrahim,Kamara,Medical Officer,1,2010-02-06
+4,Kumba,Johnson,Clinical Officer,1,2008-08-05
+5,Musu,Sankoh,Nurse,1,2012-12-10
+6,Fatima,Kamara,Nurse,1,2011-07-31
+7,Christiana,Mansaray,Nurse,1,2011-06-27
+8,Christiana,Bangura,Specialist,2,2010-01-29
+9,Alpha,Bah,Medical Officer,2,2021-07-16
+10,Aminata,Kallon,Medical Officer,2,2020-01-10
+11,Haja,Koroma,Clinical Officer,2,2020-05-19
+12,Elizabeth,Bah,Nurse,2,2020-12-12
+13,Mariama,Sesay,Nurse,2,2022-10-31
+14,Mary,Koroma,Nurse,2,2013-03-22
+15,Osman,Mansaray,Specialist,3,2018-03-03
+16,Alpha,Turay,Medical Officer,3,2016-04-20
+17,John,Koroma,Medical Officer,3,2021-08-30
+18,Brima,Kanu,Clinical Officer,3,2011-08-31
+19,Fatima,Sillah,Nurse,3,2012-12-04
+20,Aminata,Kanu,Nurse,3,2008-09-19
+21,Haja,Mansaray,Nurse,3,2009-06-26
+22,Sia,Barrie,Midwife,3,2012-10-07
+23,Haja,Kallon,Midwife,3,2011-03-16
+24,Zainab,Sillah,Midwife,3,2020-02-02
+25,Sia,Sankoh,Midwife,3,2021-02-01
+26,Saidu,Conteh,Specialist,4,2019-06-06
+27,Ibrahim,Bangura,Medical Officer,4,2011-06-06
+28,Samuel,Johnson,Medical Officer,4,2009-06-04
+29,Kelvin,Kallon,Clinical Officer,4,2019-11-13
+30,Musu,Kamara,Nurse,4,2023-04-04
+31,Musu,Mansaray,Nurse,4,2022-05-17
+32,Mary,Sankoh,Nurse,4,2011-07-19
+33,John,Kabia,Medical Officer,5,2012-01-03
+34,Alhaji,Fofanah,Clinical Officer,5,2022-05-01
+35,Adama,Conteh,Nurse,5,2016-05-21
+36,Musu,Kabia,Nurse,5,2008-01-05
+37,Lamin,Kamara,Medical Officer,6,2010-07-05
+38,Joseph,Kanu,Clinical Officer,6,2009-04-19
+39,Sia,Koroma,Clinical Officer,6,2009-12-02
+40,Mariama,Sillah,Nurse,6,2010-10-27
+41,Ramatu,Sillah,Nurse,6,2011-09-14

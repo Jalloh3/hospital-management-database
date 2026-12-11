@@ -1,0 +1,54 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  sqlite-checks:
+    name: Data and query checks (SQLite)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Seed data is reproducible
+        run: |
+          python scripts/generate_data.py
+          git diff --exit-code -- data sql/02_seed.sql
+      - name: Run all queries and data-quality checks
+        run: python tests/run_tests.py
+
+  mysql:
+    name: Full run on MySQL 8
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root
+        ports: ["3306:3306"]
+        options: >-
+          --health-cmd="mysqladmin ping -proot" --health-interval=5s
+          --health-timeout=5s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Load schema, seed data and views
+        run: |
+          for f in sql/01_schema.sql sql/02_seed.sql sql/03_views.sql; do
+            echo "Loading $f"
+            mysql -h 127.0.0.1 -uroot -proot < "$f"
+          done
+      - name: Run every analytical query
+        run: |
+          for q in queries/*.sql; do
+            echo "::group::$q"
+            mysql -h 127.0.0.1 -uroot -proot --table hospital_db < "$q"
+            echo "::endgroup::"
+          done
+      - name: Data-quality checks must all be 0
+        run: |
+          bad=$(mysql -h 127.0.0.1 -uroot -proot -N hospital_db < queries/13_data_quality_checks.sql | awk -F'\t' '$2 != 0' | wc -l)
+          test "$bad" -eq 0
